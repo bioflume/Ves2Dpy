@@ -13,6 +13,10 @@ if torch.cuda.is_available():
 else:
     from scipy.sparse.linalg import gmres, LinearOperator
 
+# GMRES matvec counter: time_matvec increments it through ``global matvecs``.
+matvecs = 0
+
+
 class gmres_counter(object):
     def __init__(self, disp=True):
         self._disp = disp
