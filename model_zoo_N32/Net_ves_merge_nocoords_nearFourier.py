@@ -1,6 +1,6 @@
 import torch
 import torch.nn as nn
-from torchsummary import summary
+# from torchsummary import summary  (unused; torchsummary is not a dependency)
 import math
 
 class Starter_Block(nn.Module):

@@ -4,7 +4,7 @@ torch.set_default_dtype(torch.float32)
 import sys
 sys.path.append('../mytorch')
 sys.path.append('../newtorch')
-from newtorch.curve_batch_compile import Curve
+from curve_batch_compile import Curve  # newtorch/ was renamed torch_version/ (21a2dab)
 from model_zoo_N32.Ves_relax_downsample_zerolevel import Ves_relax_downsample_zerolevel
 # from model_zoo_N32.pdeNet_Ves_fat_factor_modein5_onelevel import pdeNet_Ves_fat_factor_modein5_onelevel
 from model_zoo_N32.Net_ves_merge_adv import Net_merge_advection
